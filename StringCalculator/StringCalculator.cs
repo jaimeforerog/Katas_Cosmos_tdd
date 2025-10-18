@@ -39,6 +39,22 @@ public class StringCalculator
         resultado.Should().Be(2);
         
     }
+    [Fact]
+    public void Si_envio_Varios_numero_debe_devolver_el_Maximo()
+    {
+        //arrenge
+        string numero = "2,5,45,6";
+        //Act
+        int resultado = CalcularMaximo( numero);
+        //Assert
+        resultado.Should().Be(45);
+        
+    }
+
+    private int CalcularMaximo(string numero)
+    {
+        throw new NotImplementedException();
+    }
 
     private int CalcularMinimo(string numero)
     {
