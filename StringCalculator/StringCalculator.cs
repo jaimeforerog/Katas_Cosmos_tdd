@@ -64,7 +64,8 @@ public class StringCalculator
 
     private int CalcularLongitud(string numero)
     {
-        throw new NotImplementedException();
+        string[] partes = numero.Split(',');
+        return partes.Length;
     }
 
     private int CalcularMaximo(string numero)
