@@ -1,24 +1,30 @@
-﻿using FluentAssertions;
+﻿using System.Runtime.InteropServices.JavaScript;
+using FluentAssertions;
+using Microsoft.VisualBasic.CompilerServices;
 
 namespace StringCalculator;
 
 public class StringCalculator
 {
     [Fact]
-    public void Si_envio_Vacio_debe_retornar_vacio()
+    public void Si_envio_Vacio_debe_retornar_la_secuencia_está_vacía()
     {
         //arrenge
         string numero = "";
         
         //Act
-        int resultado = Calculador();
+        string resultado = Calculadora( numero);
         //Assert
-        resultado.Should().Be(0);
+        resultado.Should().Be("la secuencia está vacía");
         
     }
 
-    private int Calculador()
+    private string Calculadora( string numero)
     {
-        return 0;
+        if (numero == "")
+           return "la secuencia está vacía";
+ 
+        return numero;
+        
     }
 }
