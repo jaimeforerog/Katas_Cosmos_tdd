@@ -19,6 +19,6 @@ public class StringCalculator
 
     private int Calculador()
     {
-        throw new NotImplementedException();
+        return 0;
     }
 }
