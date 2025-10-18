@@ -50,34 +50,23 @@ public class StringCalculator
         resultado.Should().Be(45);
         
     }
-
     private int CalcularMaximo(string numero)
     {
-        string[] partes = numero.Split(',');
-        int maximo = int.Parse(partes[0]);
+       string[] partes = numero.Split(',');
 
-        for (int i = 1; i < partes.Length; i++)
-        {
-            int numeroActual = int.Parse(partes[i]);
-            if (numeroActual > maximo)
-                maximo = numeroActual;
-        }
-        return maximo;
+       int[] numeros = partes.Select(int.Parse).ToArray();
+
+       return numeros.Max();
     }
 
     private int CalcularMinimo(string numero)
     {
         
        string[] partes = numero.Split(',');
-       int minimo = int.Parse(partes[0]);
 
-        for (int i = 1; i < partes.Length; i++)
-        {
-           int numeroActual = int.Parse(partes[i]);
-           if (numeroActual < minimo)
-               minimo = numeroActual;
-        }
-        return minimo;
+       int[] numeros = partes.Select(int.Parse).ToArray();
+
+       return numeros.Min();
     }
 
     private string Calculadora( string numero)
