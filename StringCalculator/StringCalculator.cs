@@ -31,10 +31,10 @@ public class StringCalculator
 
     private string Calculadora( string numero)
     {
-    
+        if (numero == "")
            return "la secuencia está vacía";
  
-    
+        return numero;
         
     }
 }
