@@ -73,10 +73,21 @@ public class StringCalculator
         
     }
 
-    private double CalcularPromedio(string numero)
-    {
-        throw new NotImplementedException();
-    }
+     private double CalcularPromedio(string numero)
+     {
+            string[] partes = numero.Split(',');
+  
+            double suma = 0;
+        
+            for (int i = 0; i < partes.Length; i++)
+            {
+                int numeroActual = int.Parse(partes[i]);
+                suma=suma+ numeroActual; 
+            }
+            double promedio = suma / partes.Length;
+            return promedio;
+     }
+ 
 
 
     private int CalcularLongitud(string numero)
