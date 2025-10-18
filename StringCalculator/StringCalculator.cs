@@ -65,27 +65,18 @@ public class StringCalculator
     public void Si_envio_Varios_numero_debe_devolver_el_Promedio()
     {
         //arrenge
-        string numero = "2,2,2,2";
+        string numero = "2,3";
         //Act
         double resultado = CalcularPromedio( numero);
         //Assert
-        resultado.Should().Be(2);
+        resultado.Should().Be(2.5);
         
     }
 
      private double CalcularPromedio(string numero)
      {
-            string[] partes = numero.Split(',');
-  
-            double suma = 0;
-        
-            for (int i = 0; i < partes.Length; i++)
-            {
-                int numeroActual = int.Parse(partes[i]);
-                suma=suma+ numeroActual; 
-            }
-            double promedio = suma / partes.Length;
-            return promedio;
+         string[] partes = numero.Split(',');
+         return partes.Select(int.Parse).Average();
      }
  
 
