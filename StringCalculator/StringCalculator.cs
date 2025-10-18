@@ -53,7 +53,16 @@ public class StringCalculator
 
     private int CalcularMaximo(string numero)
     {
-        throw new NotImplementedException();
+        string[] partes = numero.Split(',');
+        int maximo = int.Parse(partes[0]);
+
+        for (int i = 1; i < partes.Length; i++)
+        {
+            int numeroActual = int.Parse(partes[i]);
+            if (numeroActual > maximo)
+                maximo = numeroActual;
+        }
+        return maximo;
     }
 
     private int CalcularMinimo(string numero)
