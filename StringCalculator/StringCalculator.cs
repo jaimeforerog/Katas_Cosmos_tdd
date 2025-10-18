@@ -61,6 +61,23 @@ public class StringCalculator
         resultado.Should().Be(4);
         
     }
+    [Fact]
+    public void Si_envio_Varios_numero_debe_devolver_el_Promedio()
+    {
+        //arrenge
+        string numero = "2,2,2,2";
+        //Act
+        double resultado = CalcularPromedio( numero);
+        //Assert
+        resultado.Should().Be(2);
+        
+    }
+
+    private double CalcularPromedio(string numero)
+    {
+        throw new NotImplementedException();
+    }
+
 
     private int CalcularLongitud(string numero)
     {
