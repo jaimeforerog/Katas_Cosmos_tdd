@@ -72,15 +72,31 @@ public class StringCalculator
         resultado.Should().Be(2.5);
         
     }
+    [Fact]
+    public void Si_envio_Varios_numero_debe_sacarPromedio_Maximo_minimo_Longitud()
+    {
+        //arrenge
+        string numero = "10,15,4,5";
+        //Act
+        double promedio = CalcularPromedio( numero);
+        int longitud = CalcularLongitud( numero);
+        int maximo = CalcularMaximo( numero);
+        int minimo = CalcularMinimo( numero);
+        
+        //Assert
+        promedio.Should().Be(8.5);
+        maximo.Should().Be(15);
+        minimo.Should().Be(4);
+        longitud.Should().Be(4);
+        
+        
+    }
 
      private double CalcularPromedio(string numero)
      {
          string[] partes = numero.Split(',');
          return partes.Select(int.Parse).Average();
      }
- 
-
-
     private int CalcularLongitud(string numero)
     {
         string[] partes = numero.Split(',');
