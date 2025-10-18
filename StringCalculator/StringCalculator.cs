@@ -42,7 +42,17 @@ public class StringCalculator
 
     private int CalcularMinimo(string numero)
     {
-        throw new NotImplementedException();
+        
+       string[] partes = numero.Split(',');
+       int minimo = int.Parse(partes[0]);
+
+        for (int i = 1; i < partes.Length; i++)
+        {
+           int numeroActual = int.Parse(partes[i]);
+           if (numeroActual < minimo)
+               minimo = numeroActual;
+        }
+        return minimo;
     }
 
     private string Calculadora( string numero)
