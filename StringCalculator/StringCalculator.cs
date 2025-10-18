@@ -28,6 +28,22 @@ public class StringCalculator
         resultado.Should().Be(numero);
         
     }
+    [Fact]
+    public void Si_envio_Varios_numero_debe_devolver_el_minimo()
+    {
+        //arrenge
+        string numero = "2,5,45,6";
+        //Act
+         int resultado = CalcularMinimo( numero);
+        //Assert
+        resultado.Should().Be(2);
+        
+    }
+
+    private int CalcularMinimo(string numero)
+    {
+        throw new NotImplementedException();
+    }
 
     private string Calculadora( string numero)
     {
