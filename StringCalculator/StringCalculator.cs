@@ -50,6 +50,23 @@ public class StringCalculator
         resultado.Should().Be(45);
         
     }
+    [Fact]
+    public void Si_envio_Varios_numero_debe_devolver_la_Cantidad_de_numeros()
+    {
+        //arrenge
+        string numero = "2,5,45,6";
+        //Act
+        int resultado = CalcularLongitud( numero);
+        //Assert
+        resultado.Should().Be(4);
+        
+    }
+
+    private int CalcularLongitud(string numero)
+    {
+        throw new NotImplementedException();
+    }
+
     private int CalcularMaximo(string numero)
     {
        string[] partes = numero.Split(',');
